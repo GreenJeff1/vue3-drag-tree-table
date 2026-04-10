@@ -29,7 +29,11 @@
   "dependencies": {},
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/yourname/vue3-drag-tree-table.git"
+    "url": "git+https://github.com/GreenJeff1/vue3-drag-tree-table.git"
+  },
+  "homepage": "https://github.com/GreenJeff1/vue3-drag-tree-table#readme",
+  "bugs": {
+    "url": "https://github.com/GreenJeff1/vue3-drag-tree-table/issues"
   },
   "devDependencies": {
     "@vitejs/plugin-vue": "^5.2.4",
